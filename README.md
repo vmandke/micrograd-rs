@@ -1,0 +1,1 @@
+Rust implementation of [micrograd](https://github.com/karpathy/micrograd), following the [Zero to Hero](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ) lecture by Andrej Karpathy.
